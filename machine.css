@@ -1,0 +1,7 @@
+/* Fit the EU-DEMO wordmark and its drawing on compact phones. */
+@media (max-width: 366px) {
+  .workbench .top .brand h1 { font-size: 14px; }
+  .workbench .top .brand .coil-mark { width: 21px; }
+  .workbench .top .brand { gap: 4px; }
+  #inspPanel .winding { width: 25%; }
+}

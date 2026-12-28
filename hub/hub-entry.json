@@ -1,0 +1,97 @@
+{
+  "families": {
+    "id": "eu-demo",
+    "code": null,
+    "name": "Demonstration tokamak",
+    "deviceName": "EU-DEMO",
+    "topology": "spherical",
+    "group": "tokamak",
+    "field": "spherical",
+    "fieldTag": "Low aspect ratio",
+    "accent": "#df986b",
+    "keyFigure": [
+      "8.60 m",
+      "major radius"
+    ],
+    "hero": "/heroes/hero-eu-demo-cutaway.webp",
+    "heroSmall": "/heroes/hero-eu-demo-cutaway-900.webp",
+    "heroThumb": "/heroes/hero-eu-demo-cutaway-240.webp",
+    "heroAlt": "The plasma sits inside the blanket and D-shaped field coils.",
+    "heroCaption": "EU-DEMO · LAR 2025",
+    "status": "Local",
+    "live": false,
+    "external": true,
+    "href": null,
+    "actionLabel": "Open 3D study",
+    "summary": "A European concept for a tokamak power plant. Follow a projected pulse and inspect one long-leg divertor cassette.",
+    "lawson": null,
+    "aspect": 2.8,
+    "shortName": "EU-DEMO"
+  },
+  "devices": {
+    "id": "eu-demo",
+    "name": "EU-DEMO",
+    "kind": "Demonstration tokamak",
+    "topology": "spherical",
+    "sync": false,
+    "url": null,
+    "status": "local",
+    "description": "The 2025 low-aspect-ratio design with a candidate ceramic breeder. Vessel, ports and winding cases are schematic. Reference only.",
+    "repo": null,
+    "thumb": "/heroes/hero-eu-demo-cutaway-900.webp",
+    "thumbLabel": "The plasma sits inside the blanket and D-shaped field coils.",
+    "views": {
+      "cutaway": {
+        "src": "/heroes/hero-eu-demo-cutaway.webp",
+        "label": "LAR cutaway",
+        "caption": "The plasma sits inside the blanket and D-shaped field coils.",
+        "fit": "whole"
+      },
+      "exploded": {
+        "src": "/heroes/eu-demo-exploded.webp",
+        "label": "Separated systems",
+        "caption": "Follow the vessel sectors, access ducts and magnets.",
+        "fit": "whole"
+      },
+      "detail": {
+        "src": "/heroes/eu-demo-detail.webp",
+        "label": "Divertor cassette",
+        "caption": "Two targets flank the shielding liner and reflector plates.",
+        "fit": "whole"
+      }
+    },
+    "specs": [
+      [
+        "Major radius",
+        "8.60 m"
+      ],
+      [
+        "Aspect ratio",
+        "2.8"
+      ],
+      [
+        "Toroidal field on axis",
+        "4.39 T"
+      ],
+      [
+        "Net design target",
+        "350 MWe"
+      ]
+    ],
+    "links": []
+  },
+  "accent": "#df986b",
+  "keyFigure": [
+    "8.60 m",
+    "major radius"
+  ],
+  "lawson": null,
+  "sources": {
+    "S1": "https://publikationen.bibliothek.kit.edu/1000180671/158745199",
+    "S4": "https://conferences.iaea.org/event/394/contributions/37605/attachments/21354/36662/Revised%20Divertor%20Design%20for%20the%20new%20European%20%E2%80%99DEMO%20LAR%E2%80%99%20.pdf",
+    "S5": "https://conferences.iaea.org/event/392/papers/36159/files/13238-Manuscript_Afanasenko_FEC%202025.pdf"
+  },
+  "notes": {
+    "scope": "Design projections only. No measured Lawson point."
+  }
+}
