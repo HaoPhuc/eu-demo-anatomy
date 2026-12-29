@@ -21,7 +21,7 @@ The PF packs use published coordinates and sizes. The D-shaped plasma uses 95% f
 
 ## Files and checks
 
-Edit data.js, machine.js, config.js, machine.css, checks/machine.js and the title, icon and name in page/. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in package-lock.json. The hub folder contains the catalogue entry and pictures.
+Edit data.js, machine.js, config.js, machine.css, checks/machine.js and the title, icon and name in page/. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.1.0, pinned with its hash in package-lock.json. The hub folder contains the catalogue entry and pictures.
 
 | Command | Runs |
 | --- | --- |
