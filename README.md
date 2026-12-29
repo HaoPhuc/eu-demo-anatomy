@@ -1,6 +1,6 @@
 # EU-DEMO interactive anatomy
 
-Open **EU-DEMO.html** in a WebGL-enabled browser for the single-file edition, or open **index.html** beside its source files. No server, install or build step is required. The model, fonts and Three.js are local. Source links, speech recognition and optional hand tracking can need a network or browser permissions.
+Run `npm ci` and `npm run build` with Node 22 or later. Then open `dist/EU-DEMO.html` in a WebGL-enabled browser for the single-file edition, or `dist/index.html` beside its files. No server is needed. The model, fonts and Three.js are local. Source links, speech recognition and optional hand tracking can need a network or browser permissions.
 
 This study depicts the 2025 low-aspect-ratio European demonstration tokamak concept. It groups 188 selectable pieces into 12 component families. Counts include schematic access routes and modelling sectors. Reference only. No assembly procedure, capacity guarantee or engineering clearance is implied.
 
@@ -21,22 +21,16 @@ The PF packs use published coordinates and sizes. The D-shaped plasma uses 95% f
 
 ## Files and checks
 
-Edit the device slots in data.js, machine.js, config.js, machine.css, checks/machine.js and the two marked blocks in index.html. Shared code is in frame/. The hub folder contains a local catalogue entry and render helper. The static viewer is standalone.
+Edit data.js, machine.js, config.js, machine.css, checks/machine.js and the title, icon and name in page/. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in package-lock.json. The hub folder contains the catalogue entry and pictures.
 
-Run these commands from this directory in PowerShell with Node and Chrome or Edge. Run browser suites serially. The hub renderer also needs Python and Pillow.
+| Command | Runs |
+| --- | --- |
+| `npm run check` | data, shared features, offline copy and smoke tests |
+| `npm run release` | the same with no draft value allowed, plus the full layout gate |
+| `npm run check -- parity` | one suite: `data`, `parity`, `offline`, `smoke` or `gate` |
+| `npx fusion-frame pictures eu-demo` | the hub pictures; needs Python with Pillow |
 
-```powershell
-node checks/frame.mjs --release
-node checks/check-data.mjs frame/data-kit.js data.js --cite-file index.html --release
-node checks/pack.mjs EU-DEMO.html
-Copy-Item EU-DEMO.html offline.html
-node checks/check.mjs . checks/smoke.json out/smoke
-node checks/check.mjs . checks/parity.json out/parity
-node checks/check.mjs . checks/offline.json out/offline
-node checks/gate/matrix.mjs --states checks/states.json | Set-Content -Encoding utf8NoBOM out/gate.json
-node checks/check.mjs . out/gate.json out/gate
-node hub/render.mjs eu-demo
-```
+Checks need Node 22 or later and Chrome or Edge. Results go to `out/`. On Windows, `$env:CHECK_FLAGS = '--use-angle=d3d11'` makes them use the graphics card.
 
 <!-- fusion-anatomy-machines:start -->
 ## All Fusion Anatomy machines
